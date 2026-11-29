@@ -5618,7 +5618,20 @@
   "ff6da256cd910e278e1ba3315df5a328": 1795929605.6098335,
   "8d1f7e0bc184f12c96931684ce1b2ccd": 1795929605.8959758,
   "7f6f791c994203e60e4eda44003e8514": 1795929605.896002,
-  "80a9471e9419cf3d8d7e183df65e00f6": 1795929605.896017
+  "80a9471e9419cf3d8d7e183df65e00f6": 1795929605.896017,
+  "ed73c1634d6599e1e8e776e94bc009b7": 1795930225.1774993,
+  "24043cde947378d7afc1465d23f9ce88": 1795930225.177506,
+  "16068260cb769d7b95110c89f8af393b": 1795930225.1775434,
+  "55e6d188333edc11dfe1a1c9b098ddd6": 1795930225.177579,
+  "360804c73a35be4e38123f91fc312667": 1795930225.177601,
+  "baa6786e25f964dd83b3c4f08f249d80": 1795930225.1776078,
+  "ed182a290f4964b28d1d2f6ccce6aaec": 1795930225.177664,
+  "35f35581ab43f956b57d0cf6c1791c0b": 1795930225.1776772,
+  "e398e70bb4693af4ddc6b866f816746c": 1795930225.1777475,
+  "392890336cfd3461404cb16ef9d6f822": 1795930225.4627266,
+  "b29b85f2ec657146e68a6e7698d04358": 1795930225.4627984,
+  "ad3e700f88036852baee078bfc42533e": 1795930225.8457541,
+  "200b7822761a2dd6f3a9ece6aaddd1d6": 1795930225.845835
  },
  "recent_posts": [
   "US Inflation Data Fuels Rate Hike Bets, Gold Dips Below $3,500",
@@ -5632,7 +5645,8 @@
   "Macro data (jaise NFP ya CPI) forecast se better aaye, par price expected direction ke opposite move karke value area mein lot aaye. Iska matlab?",
   "Bitcoin perpetual futures mein funding rate positive hai aur price bhi upar ja raha hai, lekin volume drop ho raha hai. Iska kya matlab ho sakta hai?",
   "Gold (XAUUSD) mein US real yields badh rahe hain, par dollar (DXY) girne ke bawajood gold price mein strong buying dikh rahi hai. Iska kya possible matlab ho sakta hai?",
-  "Pichle trade mein bada loss hone ke turant baad, bina setup ke NQ ya Gold mein ek aur position le lena kya kehlata hai?"
+  "Pichle trade mein bada loss hone ke turant baad, bina setup ke NQ ya Gold mein ek aur position le lena kya kehlata hai?",
+  "Market profile mein agar session ke pehle ghante ke range (Initial Balance) ke bahar price jaakar single prints chhodta hai, toh yeh kya indicate karta hai?"
  ],
  "recent_polls": [
   "Nasdaq me 3.3% crash aur Gold $3,500 ke niche. Aise high volatility din me aapka plan kya hai?",
@@ -5651,7 +5665,8 @@
   "2026-11-28:poll1": true,
   "2026-11-28:promo1": true,
   "2026-11-29:brief": true,
-  "2026-11-29:promo0": true
+  "2026-11-29:promo0": true,
+  "2026-11-29:poll0": true
  },
  "alerted": [],
  "daily_count": {},
