@@ -38,11 +38,11 @@ No additional membership fees. No extra charges.
 
 {FOOTER}""",
 
-    "value": f"""🐎 <b>Market padhna seekhna hai, sirf signals follow karna nahi?</b>
+    "value": f"""🐎 <b>Want to learn to read the market, not just follow signals?</b>
 
-OLD MONEY BULLSEYE CLUB mein har hafte market discussions aur educational sessions hote hain: Volume Profile, Order Flow, aur Gold/NQ/BTC ke key levels ka logic. Community ke saath seekho, akele nahi.
+OLD MONEY BULLSEYE CLUB runs weekly market discussions and educational sessions: Volume Profile, Order Flow, and the logic behind key areas on Gold, NQ and BTC. Learn with a community, not alone.
 
-<b>Join kaise karein:</b> neeche diye ELEFIN link se account kholo aur $200+ deposit karo. Koi alag membership fee nahi.
+<b>How to join:</b> open an account through the ELEFIN link below and deposit $200 or more. No separate membership fee.
 
 {LINKS}
 
@@ -52,7 +52,7 @@ OLD MONEY BULLSEYE CLUB mein har hafte market discussions aur educational sessio
 
     "short": f"""🐎 <b>OLD MONEY BULLSEYE CLUB</b>: weekly market sessions + VIP community.
 
-Join: partner account kholo + $200 deposit. No membership fee.
+Join: open a partner account + deposit $200. No membership fee.
 ELEFIN: https://partners.elefin.com/go/BQXB-B6LPZB (code <code>BQXB-B6LPZB</code>)
 
 📩 DM @SHUBH_Bullseye

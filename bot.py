@@ -317,10 +317,10 @@ def run_calendar(state, now):
         ek = f"{ev['ist'].isoformat()}|{ev['title']}"
         if 0 < mins <= config.EVENT_ALERT_MIN_BEFORE and ek not in state["alerted"]:
             e = html.escape
-            text = (f"⏰ <b>{int(mins)} min mein: {e(ev['country'])} {e(ev['title'])}</b>\n\n"
+            text = (f"⏰ <b>In {int(mins)} min: {e(ev['country'])} {e(ev['title'])}</b>\n\n"
                     f"Forecast: {e(ev.get('forecast') or '-')}  |  Previous: {e(ev.get('previous') or '-')}\n"
-                    f"Release ke around spreads aur volatility badh sakte hain. Size chhota rakho, "
-                    f"pehli candle ke peeche mat bhaago, volume confirm hone do.\n\n{config.HASHTAG}")
+                    f"Spreads and volatility can widen around the release. Keep size small, "
+                    f"don't chase the first candle, and let volume confirm the move.\n\n{config.HASHTAG}")
             send_text(text)
             state["alerted"].append(ek)
             log("posted alert:", ev["title"])
