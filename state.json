@@ -6482,7 +6482,25 @@
   "46691c7206d87fc7ae56b6cb92c595fa": 1795960535.4728606,
   "09add877145c3924b0ba11dbeb883af9": 1795960535.4728703,
   "7fdaadaa672b1dd31bac71bae57ef5dd": 1795960535.472954,
-  "956c6e8dde1d63851c1f31eacc7a6fc8": 1795960535.4730306
+  "956c6e8dde1d63851c1f31eacc7a6fc8": 1795960535.4730306,
+  "e09a4737bb70c271e3988e7ef7e35514": 1795961166.851476,
+  "faa280db53fab446d999dc986e7ad521": 1795961166.851498,
+  "8ffb2fe6e67b52d29ab1c21a2d889304": 1795961166.8515892,
+  "3fed8ed8f65e1f3b79e573b24eee7b52": 1795961166.8515944,
+  "3eca256fd642e8c1d93b603119d88231": 1795961166.8516495,
+  "8194569f4d9d1a2bedabbcaf241d5f22": 1795961166.851673,
+  "c84ff40e8f6cf324ca2fa9069649c7e7": 1795961166.8516812,
+  "311fa5eea3393483836ace566937e930": 1795961166.8517227,
+  "9ea2ac56b1df8d914174ce9165f91737": 1795961166.8517358,
+  "018e2a0693c8355c47b7e0315172382d": 1795961166.8517816,
+  "a4475ac3a811b2c66e2f55669f4f3eff": 1795961167.128248,
+  "e8083da92391e3da3fb1637fb67b1964": 1795961167.1282828,
+  "5c7b10247e96ef603395ec590e92aebd": 1795961167.1283672,
+  "9f038db97b57148df16ff777b3c487f0": 1795961167.7504334,
+  "07173419f58494d6c03da3e0772d1e1a": 1795961167.7506435,
+  "efd54896d3dab3c46970a89d390f946c": 1795961167.7506638,
+  "090b1bc449d43b62f5e9c484d0aa8b97": 1795961167.7506828,
+  "004d6b6825c3f11d34fb8ee85551cfb6": 1795961167.7507386
  },
  "recent_posts": [
   "US Inflation Data Fuels Rate Hike Bets, Gold Dips Below $3,500",
@@ -6502,7 +6520,8 @@
  "recent_polls": [
   "Nasdaq me 3.3% crash aur Gold $3,500 ke niche. Aise high volatility din me aapka plan kya hai?",
   "Nasdaq me 3.3% fall aur Bitcoin ETFs me outflows ke baad, aaj aapka risk management plan kya hai?",
-  "US dollar aur yields me surge ke baad, aaj ke session me aapka focus kis asset class par hai?"
+  "US dollar aur yields me surge ke baad, aaj ke session me aapka focus kis asset class par hai?",
+  "With Nasdaq dropping 3.3% and yields extending gains, how are you approaching your risk management today?"
  ],
  "done": {
   "2026-11-27:brief": true,
@@ -6517,7 +6536,8 @@
   "2026-11-28:promo1": true,
   "2026-11-29:brief": true,
   "2026-11-29:promo0": true,
-  "2026-11-29:poll0": true
+  "2026-11-29:poll0": true,
+  "2026-11-29:poll1": true
  },
  "alerted": [],
  "daily_count": {},
