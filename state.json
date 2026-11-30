@@ -1,23 +1,5 @@
 {
  "seen": {
-  "7831486c89ff9ce1514fe7510726caab": 1795757504.534361,
-  "e3544408f3bfb3d63f1b10a99423aefa": 1795757504.5344267,
-  "fc7d03303b0680e20e7b11cc52f6aca3": 1795757504.5344486,
-  "9295cd9607a4e8be645ec348eb6d3149": 1795757504.534476,
-  "ef8c6e6d713faec053c01bb9ee994b6a": 1795757504.5344834,
-  "263cfaa7f91b2757cd367f8654ed412c": 1795757504.5345237,
-  "a0e5fdf14869b1ec1dfcf2df93bc1b0d": 1795757504.534531,
-  "c0346388ced78b2654bd9dad0033a7a3": 1795757504.5346038,
-  "bf0ff75e4d8f88e83076cb21b8ae9c02": 1795757504.5346189,
-  "608c1a949dabee65a2897e2608408fd9": 1795757504.5346844,
-  "8526e5b42c4707b4f9568901e198265e": 1795757505.070836,
-  "88384cff42cbb69b25393950d40de4ea": 1795757505.411464,
-  "857fe18c33c5b6bb489cb4ddfeaea7e2": 1795757505.4114933,
-  "d9374c1efeb052bc028b4ce2ab9f6e3e": 1795757505.4115052,
-  "f00c47158743d2e3e499a83b35f13926": 1795757505.4115279,
-  "453343dc7637b4373a7f534208a3118a": 1795757505.411545,
-  "bb29fd716bff7793ffb83748eca5402f": 1795757505.4115915,
-  "c74dc6cfdfc18e34735db92058760f57": 1795757505.411601,
   "9bd513cdbc36fc7a33f6f666d3fc5f25": 1795758109.3051097,
   "8fa2cd152c5e35d021fe89b36fe51bc3": 1795758109.3051212,
   "1a85c68b1388eb8b4bd6353742046196": 1795758109.305141,
@@ -6698,7 +6680,23 @@
   "5d3a23ea5130996b7ca4c99b514c2abf": 1796016596.6516545,
   "927863ee4231f5c33dae6c5c0c37030d": 1796016596.65167,
   "c6de834b2a0c5c5a24d47cb40df4aefd": 1796016596.6516855,
-  "23cccb07e38ef8266abef2c7197e1a7b": 1796016596.6516964
+  "23cccb07e38ef8266abef2c7197e1a7b": 1796016596.6516964,
+  "1b112b6795a409a4ae03149c44218a6d": 1796017211.2734194,
+  "91521ac7c66d4620ffde03ce8e18fa1b": 1796017211.2734733,
+  "ba3067d3613a64af9a2f566ccd740b19": 1796017211.2736192,
+  "e6a750d50560b8d633a746ae460d32a6": 1796017211.2736478,
+  "e3713876a1257f627244debbac05aa15": 1796017211.2736676,
+  "90ba3591f0483be5c70f73034311f495": 1796017211.2736807,
+  "c5164d74caec8630f27f1b90206f81e8": 1796017211.7526238,
+  "762161af5e24cd3b4bc121d82812968c": 1796017211.7526462,
+  "c03670f059697e97cd89ae30f7a50004": 1796017211.7526932,
+  "3a41e719d39d14de350f93650fee665d": 1796017211.752716,
+  "2b03c464ecf3677abf291b744c1e629c": 1796017211.7527595,
+  "ee85bdaaf112044226c4f135bf5e6a4a": 1796017211.7527778,
+  "0d15959cfe85375258e30ed1285e9b61": 1796017211.752925,
+  "6973fafb084876b49fbe17f6572dca47": 1796017211.7529325,
+  "f7019a02f2f888c9e2f1ee890aa051d6": 1796017212.613362,
+  "484f63a4d844deab25e7cb50bb79c85a": 1796017212.6136234
  },
  "recent_posts": [
   "US Inflation Data Fuels Rate Hike Bets, Gold Dips Below $3,500",
@@ -6713,7 +6711,8 @@
   "Bitcoin perpetual futures mein funding rate positive hai aur price bhi upar ja raha hai, lekin volume drop ho raha hai. Iska kya matlab ho sakta hai?",
   "Gold (XAUUSD) mein US real yields badh rahe hain, par dollar (DXY) girne ke bawajood gold price mein strong buying dikh rahi hai. Iska kya possible matlab ho sakta hai?",
   "Pichle trade mein bada loss hone ke turant baad, bina setup ke NQ ya Gold mein ek aur position le lena kya kehlata hai?",
-  "Market profile mein agar session ke pehle ghante ke range (Initial Balance) ke bahar price jaakar single prints chhodta hai, toh yeh kya indicate karta hai?"
+  "Market profile mein agar session ke pehle ghante ke range (Initial Balance) ke bahar price jaakar single prints chhodta hai, toh yeh kya indicate karta hai?",
+  "Gold (XAUUSD) faces rising US real yields and a stronger US Dollar, yet physical bullion buying stays strong. What does this most likely signal?"
  ],
  "recent_polls": [
   "Nasdaq me 3.3% crash aur Gold $3,500 ke niche. Aise high volatility din me aapka plan kya hai?",
@@ -6733,7 +6732,8 @@
   "2026-11-29:poll1": true,
   "2026-11-29:promo1": true,
   "2026-11-30:brief": true,
-  "2026-11-30:promo0": true
+  "2026-11-30:promo0": true,
+  "2026-11-30:poll0": true
  },
  "alerted": [],
  "daily_count": {},
