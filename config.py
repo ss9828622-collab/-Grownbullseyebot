@@ -52,3 +52,9 @@ CALENDAR_CURRENCIES = {"USD"}  # US data moves Gold, NQ and BTC most
 CALENDAR_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 
 HASHTAG = "#GrownBullsEye"
+
+# ---- On/off switches (set to True to turn a feature back on) ----
+NEWS_ON = False       # breaking news posts
+CALENDAR_ON = False   # 9:30 AM calendar + event alerts
+POLLS_ON = False      # 11 AM quiz + 7:30 PM market poll
+# Promos have their own switch: ENABLED in promos.py

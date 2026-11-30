@@ -420,16 +420,17 @@ def main():
             run_polls(state, dt.datetime.combine(now.date(), slot, IST), [])
         save_state(state)
         return
-    steps = [("calendar", lambda: run_calendar(state, now))]
+    steps = [("calendar", lambda: run_calendar(state, now))] if config.CALENDAR_ON else []
     today_events = []
     for name, fn in steps:
         try:
             today_events = fn() or []
         except Exception as e:
             log(f"{name} failed: {e}")
-    for name, fn in [("polls", lambda: run_polls(state, now, today_events)),
-                     ("promos", lambda: run_promos(state, now)),
-                     ("news", lambda: run_news(state, now))]:
+    jobs = [("polls", lambda: run_polls(state, now, today_events), config.POLLS_ON),
+            ("promos", lambda: run_promos(state, now), True),
+            ("news", lambda: run_news(state, now), config.NEWS_ON)]
+    for name, fn in [(n, f) for n, f, on in jobs if on]:
         try:
             fn()
         except Exception as e:
