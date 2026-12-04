@@ -26,12 +26,13 @@
   "2026-12-02:promo0": true,
   "2026-12-02:promo1": true,
   "2026-12-03:promo0": true,
-  "2026-12-03:promo1": true
+  "2026-12-03:promo1": true,
+  "2026-12-04:promo0": true
  },
  "alerted": [],
  "daily_count": {},
  "promo_rot": {
-  "0": 7,
+  "0": 8,
   "1": 7
  }
 }
