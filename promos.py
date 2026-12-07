@@ -3,7 +3,7 @@
 Edit the texts or schedule here. Versions rotate so members don't see the same post every time.
 """
 
-ENABLED = True    # set False to stop promo posts
+ENABLED = False   # set True to restart promo posts
 
 START_DATE = "2026-11-27"   # scheduled promos run from this date (IST)
 
